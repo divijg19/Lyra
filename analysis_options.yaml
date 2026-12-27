@@ -1,0 +1,11 @@
+include: package:flutter_lints/flutter.yaml
+analyzer:
+  exclude:
+    - "**\/*.g.dart"
+    - build/**
+    - android/**
+    - ios/**
+linter:
+  rules:
+    always_use_package_imports: false
+    avoid_relative_lib_imports: true
